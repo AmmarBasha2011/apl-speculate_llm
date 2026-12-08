@@ -1,0 +1,20 @@
+{
+  "name": "speculate_llm",
+  "package": "speculate-llm",
+  "version": "1.0.0",
+  "title": "مكتبة speculate_llm — مكتبة speculate للغة APL للغة APL",
+  "description": "مكتبة speculate للغة APL. كلمات عربية للغة APL تلف حزمة speculate.",
+  "entry": "speculate_llm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "speculate-llm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "speculate_llm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-speculate_llm"
+}
